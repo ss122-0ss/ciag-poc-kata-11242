@@ -59,7 +59,7 @@ jobs:
         with:
           persist-credentials: false
       - name: get-kata-artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: kata-artifacts-amd64-*
           path: tools/packaging/kata-deploy/local-build/build
@@ -68,7 +68,7 @@ jobs:
       # kata-ctl ships in the kata-tools bundle under its own artifact name, so
       # stage it into the build dir separately to bake it into the deploy image.
       - name: get-kata-ctl
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: kata-tools-artifacts-amd64-kata-ctl
           path: tools/packaging/kata-deploy/local-build/build
