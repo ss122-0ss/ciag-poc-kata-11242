@@ -155,7 +155,7 @@ jobs:
           echo "KATA_GO_STATIC_TARBALL=${tarball}" >> "$GITHUB_ENV"
 
       - name: Download amd64 artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-tarball-amd64
 
@@ -167,7 +167,7 @@ jobs:
           ARCHITECTURE: amd64
 
       - name: Download amd64 Substrate guest artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-substrate-tarball-amd64
 
@@ -179,7 +179,7 @@ jobs:
           KATA_SUBSTRATE_STATIC_TARBALL: kata-static-substrate.tar.zst
 
       - name: Download amd64 Go runtime artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-go-static-tarball-amd64
 
@@ -191,7 +191,7 @@ jobs:
           ARCHITECTURE: amd64
 
       - name: Download arm64 artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-tarball-arm64
 
@@ -203,7 +203,7 @@ jobs:
           ARCHITECTURE: arm64
 
       - name: Download arm64 Substrate guest artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-substrate-tarball-arm64
 
@@ -215,7 +215,7 @@ jobs:
           KATA_SUBSTRATE_STATIC_TARBALL: kata-static-substrate.tar.zst
 
       - name: Download arm64 Go runtime artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-go-static-tarball-arm64
 
@@ -227,7 +227,7 @@ jobs:
           ARCHITECTURE: arm64
 
       - name: Download s390x artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-tarball-s390x
 
@@ -239,7 +239,7 @@ jobs:
           ARCHITECTURE: s390x
 
       - name: Download s390x Go runtime artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-go-static-tarball-s390x
 
@@ -251,7 +251,7 @@ jobs:
           ARCHITECTURE: s390x
 
       - name: Download ppc64le artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-static-tarball-ppc64le
 
@@ -263,7 +263,7 @@ jobs:
           ARCHITECTURE: ppc64le
 
       - name: Download ppc64le Go runtime artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-go-static-tarball-ppc64le
 
@@ -298,7 +298,7 @@ jobs:
           echo "KATA_TOOLS_STATIC_TARBALL=${tarball}" >> "$GITHUB_ENV"
 
       - name: Download ${{ matrix.arch }} tools artifacts
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: kata-tools-static-tarball-${{ matrix.arch }}
 
